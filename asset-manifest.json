@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/todocrud/static/css/main.a108eb67.css",
+    "main.js": "/todocrud/static/js/main.fa9684f3.js",
+    "static/js/453.0ad5da9f.chunk.js": "/todocrud/static/js/453.0ad5da9f.chunk.js",
+    "index.html": "/todocrud/index.html",
+    "main.a108eb67.css.map": "/todocrud/static/css/main.a108eb67.css.map",
+    "main.fa9684f3.js.map": "/todocrud/static/js/main.fa9684f3.js.map",
+    "453.0ad5da9f.chunk.js.map": "/todocrud/static/js/453.0ad5da9f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a108eb67.css",
+    "static/js/main.fa9684f3.js"
+  ]
+}
